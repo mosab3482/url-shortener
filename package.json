@@ -1,19 +1,19 @@
 {
-  "name": "url_shortener",
+  "name": "url-shortener",
   "version": "1.0.0",
-  "description": "URL Shortener",
-  "homepage": "https://github.com/mosab3482/URL_Shortener#readme",
+  "description": "URL shortener with Redis cache-aside redirects, MongoDB storage and click tracking",
+  "homepage": "https://github.com/mosab3482/url-shortener#readme",
   "bugs": {
-    "url": "https://github.com/mosab3482/URL_Shortener/issues"
+    "url": "https://github.com/mosab3482/url-shortener/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mosab3482/URL_Shortener.git"
+    "url": "git+https://github.com/mosab3482/url-shortener.git"
   },
-  "license": "ISC",
-  "author": "",
+  "license": "MIT",
+  "author": "Mosab Mohammed Alawad",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
