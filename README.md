@@ -11,6 +11,8 @@
 ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+
+[![CI](https://github.com/mosab3482/url-shortener/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mosab3482/url-shortener/actions/workflows/ci.yml)
 </div>
 
 ## Overview
@@ -93,6 +95,15 @@ npm start      # requires MongoDB and Redis running locally
 ├── Dockerfile
 └── docker-compose.yaml
 ```
+
+## Tests
+
+```bash
+npm install
+npm test
+```
+
+Tests cover URL validation and short-id generation in the Mongoose model; no running database is required.
 
 ## Roadmap
 
